@@ -1,0 +1,15 @@
+node_modules/
+.gradle/
+local.properties
+android/.gradle
+android/app/build/
+android/build/
+ios/build/
+ios/Pods/
+ios/Podfile.lock
+.xcode.env.local
+.env
+*.orig.*
+.idea/
+.DS_Store
+coverage/
